@@ -1,9 +1,18 @@
 import "./App.css";
+import Footer from "./components/Footer";
+import Hero from "./components/Hero";
+import Navbar from "./components/Navbar";
+import SetApp from "./components/SetApp";
+import Testimonial from "./components/Testimonial";
 
 function App() {
   return (
     <>
-      <h1 className="text-sm font-medium">All apps Pricing</h1>
+      <Navbar />
+      <Hero />
+      <SetApp />
+      <Testimonial />
+      <Footer />
     </>
   );
 }

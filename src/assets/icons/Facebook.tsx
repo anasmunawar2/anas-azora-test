@@ -1,0 +1,22 @@
+import * as React from "react";
+import type { JSX } from "react/jsx-runtime";
+const Facebook = (
+  props: JSX.IntrinsicAttributes & React.SVGProps<SVGSVGElement>
+) => (
+  <svg
+    width={9}
+    height={18}
+    viewBox="0 0 9 18"
+    fill="none"
+    xmlns="http://www.w3.org/2000/svg"
+    {...props}
+  >
+    <path
+      fillRule="evenodd"
+      clipRule="evenodd"
+      d="M1.957 4.004V6.404H0L0.003 10.03L2.348 10.003V18H5.87V10.003H8.609L9 6.403H5.87V4.405C5.87 3.835 6 3.605 6.652 3.605H9L8.96 0.176C8.96 0.176 8.001 0 6.503 0C3.223 0 1.957 2.015 1.957 4.004Z"
+      fill="#3B5998"
+    />
+  </svg>
+);
+export default Facebook;
