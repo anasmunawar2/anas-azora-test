@@ -8,39 +8,39 @@ import RightArrow from "../assets/icons/Arrow";
 
 const SetApp = () => {
   return (
-    <section className="w-full bg-dark flex items-center justify-center px-6">
+    <section className="w-full bg-dark flex items-center justify-center px-4 md:px-6">
       <div className="max-w-7xl w-full space-y-8">
         {/* Top text */}
-        <div className="flex items-center justify-between mb-16">
-          <p className="text-4xl font-semibold text-white">
+        <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-4 md:gap-0 mb-10 md:mb-16">
+          <p className="text-3xl md:text-4xl font-semibold text-white">
             What you get on Setapp.
           </p>
-          <p className="text-lg font-normal text-white">
-            With a single monthly subscription at $9.99, you get 240+ apps for{" "}
-            <br />
+          <p className="text-base md:text-lg font-normal text-white ">
+            With a single monthly subscription at $9.99, you get 240+ apps for
+            <br className="hidden md:block" />
             your Mac.
           </p>
         </div>
 
         {/* TOP PINK CARD */}
-        <div className="bg-charm-pink rounded-[1.25rem] p-8 h-[37.8125rem] relative overflow-hidden">
-          <div className="flex flex-col lg:flex-row items-center justify-between gap-10">
+        <div className="bg-charm-pink rounded-[1.25rem] p-6 md:p-8 relative overflow-hidden h-[37.8125rem]">
+          <div className="flex items-center justify-center gap-10">
             {/* Left Text */}
             <div>
-              <div className="flex items-center justify-start gap-4">
-                <img src={Monitor} alt="Monitor" />
+              <div className="flex items-start md:items-center justify-start gap-4">
+                <img src={Monitor} alt="Monitor" className="w-12 md:w-auto" />
                 <div>
-                  <h2 className="text-dark text-[26px] font-semibold">
+                  <h2 className="text-dark text-2xl md:text-[26px] font-semibold">
                     Keep your Mac clean
                   </h2>
-                  <p className="text-dark font-normal mt-2 text-lg">
+                  <p className="text-dark font-normal mt-2 text-base md:text-lg">
                     Remove junk, scan for malware, wipe email attachments
                   </p>
                 </div>
               </div>
 
               {/* Center Pink Screen Image */}
-              <div className="mt-8 w-full">
+              <div className="mt-6 md:mt-8 w-full">
                 <img
                   src={MacSettings}
                   alt="Pink App Preview"
@@ -54,39 +54,40 @@ const SetApp = () => {
         {/* BOTTOM GRID */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 h-[39.5625rem]">
           {/* LEFT CARD */}
-          <div className="bg-cream rounded-[1.25rem] ">
+          <div className="bg-cream rounded-[1.25rem] overflow-hidden">
             <img
               src={CodeEditor}
               alt="Code Screenshot"
               className="w-full rounded-2xl"
             />
 
-            <div className="px-8">
-              <img src={CodeRunner} alt="CodeRunner" />
-              <h3 className="text-dark text-[26px] font-semibold mt-6">
+            <div className="px-6 md:px-16">
+              <img src={CodeRunner} alt="CodeRunner" className="mt-4 md:mt-0" />
+
+              <h3 className="text-dark text-2xl md:text-[26px] font-semibold mt-6">
                 Write code
               </h3>
 
-              <p className="text-dark text-lg font-normal mb-8">
+              <p className="text-dark text-base md:text-lg font-normal mb-8">
                 Create applications in more than 25 languages
               </p>
             </div>
           </div>
 
           {/* RIGHT CARD */}
-          <div className="bg-blue rounded-[1.25rem] flex flex-col h-full">
-            <div className="p-8">
+          <div className="bg-blue rounded-[1.25rem] flex flex-col h-full overflow-hidden">
+            <div className="p-6 md:p-8">
               <img
                 src={Meter}
                 alt="Meter"
-                className="mb-3 w-[4.25rem] h-[4.25rem]"
+                className="mb-3 w-[3.5rem] h-[3.5rem] md:w-[4.25rem] md:h-[4.25rem]"
               />
 
-              <h3 className="text-white text-[26px] font-semibold">
+              <h3 className="text-white text-2xl md:text-[26px] font-semibold">
                 Join meetings in a click
               </h3>
 
-              <p className="text-white text-lg font-normal mt-2">
+              <p className="text-white text-base md:text-lg font-normal mt-2">
                 Quickly access links to your meetings from menu bar
               </p>
             </div>
@@ -100,26 +101,26 @@ const SetApp = () => {
         </div>
 
         {/* CTA */}
-        <div className="flex items-center justify-center ">
-          <button className="flex items-center justify-center gap-2 cursor-pointer text-white text-xl font-medium py-8">
+        <div className="flex items-center justify-center">
+          <button className="flex items-center justify-center gap-2 cursor-pointer text-white text-lg md:text-xl font-medium py-6 md:py-8">
             <RightArrow />
             View all superpowers
           </button>
         </div>
 
         {/* Bottom text */}
-        <div className="flex items-center justify-between my-16">
-          <p className="text-4xl font-semibold text-white">
+        <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-4 md:gap-0 my-10 md:my-16">
+          <p className="text-3xl md:text-4xl font-semibold text-white">
             Your Setapp journey.
           </p>
-          <p className="text-lg font-normal text-white">
+          <p className="text-base md:text-lg font-normal text-white ">
             Type in your task into Setapp search and get instant app
-            <br />
+            <br className="hidden md:block" />
             recommendations.
           </p>
         </div>
 
-        <div className="mx-auto border-b border-white mb-16"></div>
+        <div className="mx-auto border-b border-white mb-12 md:mb-16"></div>
       </div>
     </section>
   );

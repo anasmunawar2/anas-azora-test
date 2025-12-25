@@ -27,7 +27,11 @@ const Hero = () => {
         {/* CENTER CONTENT */}
         <div className="max-w-4xl mx-auto text-center px-4">
           {/* Center Logo */}
-          <img src={HeroLogo} alt="Logo" className="mx-auto mb-8 h-24 w-24" />
+          <img
+            src={HeroLogo}
+            alt="Logo"
+            className="mx-auto mb-8 h-[7.9883rem] w-[7.9883rem]"
+          />
 
           {/* Heading */}
           <h1 className="text-4xl md:text-5xl font-bold leading-tight">
