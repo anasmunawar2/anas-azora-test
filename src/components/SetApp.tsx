@@ -15,7 +15,7 @@ const SetApp = () => {
           <p className="text-3xl md:text-4xl font-semibold text-white">
             What you get on Setapp.
           </p>
-          <p className="text-base md:text-lg font-normal text-white ">
+          <p className="text-base md:text-lg font-normal text-white">
             With a single monthly subscription at $9.99, you get 240+ apps for
             <br className="hidden md:block" />
             your Mac.
@@ -23,7 +23,7 @@ const SetApp = () => {
         </div>
 
         {/* TOP PINK CARD */}
-        <div className="bg-charm-pink rounded-[1.25rem] p-6 md:p-8 relative overflow-hidden h-[37.8125rem]">
+        <div className="bg-charm-pink rounded-[1.25rem] p-6 md:p-8 relative overflow-hidden md:h-[37.8125rem]">
           <div className="flex items-center justify-center gap-10">
             {/* Left Text */}
             <div>
@@ -52,7 +52,7 @@ const SetApp = () => {
         </div>
 
         {/* BOTTOM GRID */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 h-[39.5625rem]">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 md:h-[39.5625rem]">
           {/* LEFT CARD */}
           <div className="bg-cream rounded-[1.25rem] overflow-hidden">
             <img
@@ -113,7 +113,7 @@ const SetApp = () => {
           <p className="text-3xl md:text-4xl font-semibold text-white">
             Your Setapp journey.
           </p>
-          <p className="text-base md:text-lg font-normal text-white ">
+          <p className="text-base md:text-lg font-normal text-white">
             Type in your task into Setapp search and get instant app
             <br className="hidden md:block" />
             recommendations.
