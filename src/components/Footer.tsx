@@ -17,7 +17,8 @@ export default function Footer() {
   };
 
   return (
-    <footer className="bg-gray-extra text-white ">
+    <footer className="bg-gray-extra text-white">
+      <div className="border-b border-white py-4"></div>
       {/* Main Footer Content */}
       <div className="px-10 pt-16 pb-8 max-w-7xl mx-auto">
         <div className="grid grid-cols-5 gap-8 mb-12">

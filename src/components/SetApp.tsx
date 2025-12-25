@@ -8,7 +8,7 @@ import RightArrow from "../assets/icons/Arrow";
 
 const SetApp = () => {
   return (
-    <section className="w-full bg-dark min-h-screen flex items-center justify-center px-6">
+    <section className="w-full bg-dark flex items-center justify-center px-6">
       <div className="max-w-7xl w-full space-y-8">
         {/* Top text */}
         <div className="flex items-center justify-between mb-16">

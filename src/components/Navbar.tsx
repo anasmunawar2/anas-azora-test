@@ -8,7 +8,11 @@ const Navbar = () => {
         <nav className="max-w-7xl mx-auto flex items-center py-4 px-4">
           {/* Logo - Left */}
           <div className="flex items-center">
-            <img src={Logo} alt="Logo" className="h-6 w-auto" />
+            <img
+              src={Logo}
+              alt="Logo"
+              className="h-[1.9375rem] w-[1.25rem] cursor-pointer"
+            />
           </div>
 
           {/* EVERYTHING ELSE — Right Side */}
@@ -25,7 +29,6 @@ const Navbar = () => {
               <li className="cursor-pointer hover:text-gray-400">Podcast</li>
             </ul>
 
-            
             <div className="h-[1.25rem] border-l border-white"></div>
             {/* Right Controls */}
             <div className="flex items-center gap-4">
