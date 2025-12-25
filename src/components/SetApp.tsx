@@ -119,7 +119,7 @@ const SetApp = () => {
           </p>
         </div>
 
-        <div className="w-[73.75rem] mx-auto border-b border-white mb-16"></div>
+        <div className="mx-auto border-b border-white mb-16"></div>
       </div>
     </section>
   );

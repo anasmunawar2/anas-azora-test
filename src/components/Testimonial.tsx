@@ -84,17 +84,17 @@ const Testimonial = () => {
           </div>
 
           {/* slider dots */}
-          <div className="flex items-center justify-center gap-2 py-8">
-            <span className="w-2 h-2 bg-black rounded-full"></span>
-            <span className="w-2 h-2 bg-gray rounded-full"></span>
-            <span className="w-2 h-2 bg-gray rounded-full"></span>
-            <span className="w-2 h-2 bg-gray rounded-full"></span>
+          <div className="flex items-center justify-center gap-[1.5625rem] py-8">
+            <span className="w-[0.75rem] h-[0.75rem] bg-black rounded-full"></span>
+            <span className="w-[0.75rem] h-[0.75rem] bg-gray rounded-full"></span>
+            <span className="w-[0.75rem] h-[0.75rem] bg-gray rounded-full"></span>
+            <span className="w-[0.75rem] h-[0.75rem] bg-gray rounded-full"></span>
           </div>
         </div>
       </section>
 
       {/* Testimonials section */}
-      <section className="px-6 bg-white">
+      <section className="px-6 bg-white border-b border-dark">
         {/* Testimonials */}
         <div className="pt-18 bg-white">
           {/* Header */}
@@ -119,13 +119,14 @@ const Testimonial = () => {
             {testimonials.map((item, index) => (
               <div
                 key={index}
-                className="bg-white rounded-2xl min-w-[23.75rem] min-h-[26.4025rem] shadow-sm overflow-hidden flex flex-col"
+                className="bg-white rounded-2xl min-w-[23.75rem] min-h-[26.4025rem] overflow-hidden flex flex-col"
               >
                 <div
-                  className={`${item.bgColor} text-white text-[26px] font-medium leading-relaxed p-8 rounded-t-2xl flex-1`}
+                  className={`${item.bgColor} text-white text-[26px] font-medium leading-relaxed p-8 rounded-t-2xl flex-1 border-t-[5px] border-l-[5px] border-r-[5px] border-offwhite`}
                 >
                   {item.text}
                 </div>
+
                 <div className="bg-offwhite px-8 py-8 rounded-b-2xl">
                   <div>
                     <span className="font-semibold text-lg text-dark">
@@ -142,17 +143,17 @@ const Testimonial = () => {
               </div>
             ))}
           </div>
-          <div className="flex items-center justify-center gap-2 py-8">
-            <span className="w-2 h-2 bg-black rounded-full"></span>
-            <span className="w-2 h-2 bg-gray rounded-full"></span>
-            <span className="w-2 h-2 bg-gray rounded-full"></span>
-            <span className="w-2 h-2 bg-gray rounded-full"></span>
-            <span className="w-2 h-2 bg-gray rounded-full"></span>
-            <span className="w-2 h-2 bg-gray rounded-full"></span>
+
+          <div className="flex items-center justify-center gap-[1.5625rem] py-8">
+            <span className="w-[0.75rem] h-[0.75rem] bg-black rounded-full"></span>
+            <span className="w-[0.75rem] h-[0.75rem] bg-gray rounded-full"></span>
+            <span className="w-[0.75rem] h-[0.75rem] bg-gray rounded-full"></span>
+            <span className="w-[0.75rem] h-[0.75rem] bg-gray rounded-full"></span>
+            <span className="w-[0.75rem] h-[0.75rem] bg-gray rounded-full"></span>
+            <span className="w-[0.75rem] h-[0.75rem] bg-gray rounded-full"></span>
           </div>
         </div>
         {/* border */}
-        <div className="w-full border-b border-dark"></div>
       </section>
 
       {/* Get Started Banner Section - with split background */}

@@ -62,7 +62,7 @@ const Hero = () => {
         </div>
 
         {/* Divider */}
-        <div className="w-[73.75rem] mx-auto border-b border-white py-16"></div>
+        <div className="mx-auto border-b border-white py-16 "></div>
       </div>
     </section>
   );
